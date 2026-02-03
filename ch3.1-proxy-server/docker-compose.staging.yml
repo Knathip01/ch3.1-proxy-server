@@ -1,0 +1,8 @@
+services:
+  nginx:
+    ports:
+      - "8080:80"
+
+  backend:
+    environment:
+      - NODE_ENV=staging
